@@ -5,6 +5,9 @@ node_modules/
 /index.html
 /check.html
 
+# WorkBuddy local data
+.workbuddy/
+
 # Logs and OS files
 *.log
 .DS_Store
