@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Generated build outputs (recreate with: node build.cjs / node test.cjs)
+/index.html
+/check.html
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
